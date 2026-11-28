@@ -6,7 +6,8 @@
     "build": "vite build",
     "check": "node check.mjs",
     "repro": "vite build && node check.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "vite build && node check.mjs && vite preview"
   },
   "dependencies": {
     "@solidjs/web": "2.0.4",
@@ -20,6 +21,6 @@
     "vite": "8.3.4"
   },
   "stackblitz": {
-    "startCommand": "npm run repro"
+    "startCommand": "npm start"
   }
 }

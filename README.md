@@ -5,7 +5,12 @@
 ```sh
 npm install
 npm run repro   # vite build, then render /styled with the built server and print the <head> CSS tags
+npm start       # same, then serves the built app with `vite preview`
 ```
+
+On StackBlitz, `npm start` runs automatically. When the preview is up, open `/styled` in a new tab and view the page source. You'll see `<style data-tsr-inline-css>` and a `<link rel="stylesheet">` for the same CSS in the `<head>`.
+
+Open it on StackBlitz: https://stackblitz.com/github/MaxwellCohen/tss-solid-inline-css-repro (Solid) and https://stackblitz.com/github/MaxwellCohen/tss-solid-inline-css-repro/tree/main/react (React control).
 
 Solid (`@tanstack/solid-start` 2.0.0-rc.12, solid-js 2.0.4), this folder:
 
