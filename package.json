@@ -1,0 +1,25 @@
+{
+  "name": "tss-solid-inline-css-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "check": "node check.mjs",
+    "repro": "vite build && node check.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.4",
+    "@tanstack/solid-router": "2.0.0-rc.12",
+    "@tanstack/solid-start": "2.0.0-rc.12",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1",
+    "@solidjs/babel-plugin": "2.0.3",
+    "vite": "8.3.4"
+  },
+  "stackblitz": {
+    "startCommand": "npm run repro"
+  }
+}
